@@ -1,0 +1,3 @@
+- Track toilet locations (GPS coordinates)
+- Add new locations
+- Rate locations
